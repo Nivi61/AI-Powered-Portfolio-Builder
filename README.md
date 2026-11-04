@@ -20,7 +20,7 @@ Preview & Generate
 Frontend: HTML5, CSS3, Vanilla JavaScript
 Backend: Flask (Python)
 AI: Groq API (free tier available)
-Fonts: Google Fonts (Syne + Inter)
+
 
 📋 Requirements
 
