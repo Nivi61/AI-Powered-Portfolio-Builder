@@ -18,7 +18,9 @@ Preview & Generate
 🛠️ Tech Stack
 
 Frontend: HTML5, CSS3, Vanilla JavaScript
+
 Backend: Flask (Python)
+
 AI: Groq API (free tier available)
 
 
